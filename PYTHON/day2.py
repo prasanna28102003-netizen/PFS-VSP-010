@@ -43,9 +43,83 @@ a,b,c,d =9,4.5,'codegnan',True
 print(d)
 #a,b,c,d =9,4.5,'codegnan',true #raises NameError
 #print(d)
-"""
+
 
 #Identifiers -->Names given to variables, functions, classes, modules.....
 #They also follow the rules of variables.....
 a,b,c ="Sai",23,9
 print(a)
+
+
+#Literals,Punctuators,Operators..
+#Literals ---> These are the constants assigned to a variables
+name = "BTECH"
+age = 25
+price = 30.45
+validation = True
+print(price)
+print(type(price)) #returns the datatype of an object
+print(type(validation))
+
+#Punctuators --> they help us in storing data -->[] , {}, ()
+#[] --> Lists,() --> tuples, {} --> dictionaries and sets
+
+#Operators --> operators perform operations over operations
+#+, -, *,/,**,% (modulus), //
+
+price =1250
+discount = 0.10
+tax = 0.05
+bill = (price - (price*discount))
+final_bill = bill + (bill*tax)
+print(final_bill)
+
+
+#Datatypes --> Built-in- datatypes ---> Numeric datatypes, boolean datatype
+#None type, Sequences (Collections) ---> Strings, Lists, tuples,sets,dictionaries...
+#(mapping)
+#Python by default allows type (implict)
+
+#Numeric ---> int,float,complex
+#integer --> fixed quantities 0-9   ----> base10
+age = 23
+print(age)
+print(type(age))
+
+#float ---> discount,prices,temperature,pressure,humidity.....
+discount = 0.5
+temperature = 33.5
+pressure = 1.56
+rainfall = 12.5
+print(rainfall)
+print(type(rainfall))
+
+i4 = 23
+data =2+i4
+print(data)
+#To avoid name error
+#complex ---> real and imaginary (a+bj)
+#so i is not needed we use j
+data = 2+3j
+print(data)
+print(type(data))
+
+#boolean ---> validations True/False
+valid = True
+print(valid)
+print(type(valid))
+"""
+#Typecasting or typeconversion ----> converting one type to another type
+#int  ---->float,complex,bool
+#every built-in datatype is a built-in function.....
+age = 9 
+b = float(age)
+print(b)
+print(type(b))
+c=float(2)
+print(c)
+d=complex(age) #complexing to complex type...
+print(d)
+e = bool(age)  #bool(anything) ---> true,bool(nothing) ----> false
+print(e)
+print(type(e))
