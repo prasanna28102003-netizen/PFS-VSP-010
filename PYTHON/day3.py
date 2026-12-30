@@ -1,3 +1,4 @@
+'''
 #Float -----> int, complex , bool
 temperature = 20.8
 c = int(temperature)
@@ -33,3 +34,107 @@ print(type(d))
 e = bool(gender.real)
 print(e)
 print(type(e))
+
+
+#numeric datatypes ---> int,float,complex
+#boolean ----> True/False
+
+#boolean ----> Validations and checking cases
+password= True
+print(type(password))
+
+#convert the above case ----> other types ---> int,float,complex
+a=int(password)
+print(a)
+print(type(a))
+b= float(password)
+c= complex(password)
+print(b,c)
+d= bool(password)
+print(d)
+
+#print(2+4.5+True+35+2+5j)
+#int,float,bool,complex can perform arithmetic operations
+print(2+3.5+True-35+2+5J)
+print(True *45)
+print(False * 0 +35)
+#Follow BODMAS Rule ---> Brackets,Division,Multiplication,Addition,Subtraction
+
+#Sequence types----> Lists,strings,tuples,sets,frozensets,mapping (dict)
+#Sequence is a collection of objects (same/different)
+#lists ---> a list is a mutable,ordered,indexed,heterogenous sequence type.
+#Subjects=['mysql','python','aptitude']
+#we will enclose it in square brackets, we separted by commas
+subjects = ['python',2.5,'mysql',1.6,'aptitude', True] #empty list
+#print(subjects)
+#print(type(subjects))
+#print(len(subjects)) #len() which returns the no.of items in a collection
+#print(subjects[0]) #indexing starts at 0 and ends at len(obj)-1
+#Mutable ----> We can modify the elements in the collection
+#subjects[0] = "FASTAPI"
+#print(subjects)
+#Typecasting for above lists ---> int,float,complex,bool
+#a=int(subjects)
+#print(a)
+#b=float(subjects)
+#print(b)
+#c=complex(subjects)
+#print(c)
+d=bool(subjects)
+print(d)
+e=bool([])
+print(e)
+
+
+#Strings ----> Sequences of unicode characters, where we use single, double (quotations)
+#strings are indexed,ordered,immutable sequence
+name='codegnan'
+place='vizag'
+#place[3] = 'sai' #immutable ---->we cannot modify
+#print(name)
+#print(type(name))
+#print(len(name))
+#print(name[2])
+#a=int(name)
+#print(a)
+#b=bool(name)
+#print(b)
+#c= '543'
+#print(type(c))
+#print(len(c))
+#print(float(name))
+#print(int('1456')) #3conversion of numeric string
+c='12.45'
+d=float(c)
+#print(d)
+#print(type(d))
+e=[1,2,4]
+f=str(e)
+print(f)
+print(len(f)) #every char is mapping into index
+'''
+#Tuples ----> It is an indexed, ordered, immutable sequence, we use parenthesis
+#to denote the data... (coordinates,directions)
+data = (1,2.5,'codegnan')
+print(data)
+print(type(data))
+print(len(data))
+print(data[1])
+#data[1] ='sai' #it raises typeerror
+#convert to int,float,bool,str,list
+b=bool(data)
+print(b)
+print(type(b))
+c=str(data)
+print(c)
+print(type(c))
+d=list(data)
+print(d)
+print(type(d))
+
+
+
+
+
+
+
