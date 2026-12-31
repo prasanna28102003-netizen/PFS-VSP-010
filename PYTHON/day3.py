@@ -112,7 +112,7 @@ e=[1,2,4]
 f=str(e)
 print(f)
 print(len(f)) #every char is mapping into index
-'''
+
 #Tuples ----> It is an indexed, ordered, immutable sequence, we use parenthesis
 #to denote the data... (coordinates,directions)
 data = (1,2.5,'codegnan')
@@ -131,7 +131,81 @@ print(type(c))
 d=list(data)
 print(d)
 print(type(d))
+'''
+#sets,frozensets and mapping (dictionaries)
 
+#sets ----> A set is a multiple collection of similar or disimilar elements
+#we use set(_ to create a set... when we start inserting the elements ------ {}
+#by separting commas. A set is an unordered collection, mutable,unindexed
+'''
+data = set()
+print(data)
+print(len(data))
+print(type(data))
+data =set((1,3,4,5,2,3,4))
+print(data)
+print(len(data))
+subjects ={'python', 'aptitude','sql'}
+print(subjects)
+print(type(subjects))
+#Typecasting ----> set ----> int,float,bool,str,list,tuple......
+#b= int(data)
+#print(b)
+c=bool(data)
+d=str(complex(float(int(bool(set())))))
+print(d)
+
+f=list({1,4,5,6,4,5})
+print(f)
+print(len(f))
+g=tuple({1,4,5,6,4,5})
+print(g)
+print(len(g))
+h=str({21,23,24,25})
+print(h)
+print(len(h))
+
+#frozensets -----> frozensets are immutable,unindexed,unordered,unique values
+g= frozenset((1,3,4,5,4,5))
+print(g)
+print(type(g))
+print(len(g))
+#Typecasting of a frozenset -----> bool,str,set,list,tuple......
+b=set(g)
+print(b)
+print(type(b))
+#mapping objects (dictionaries) ---->ordered,mutable collection, we have
+#key-value pairs , keys must be unique and indexed by keys
+
+user = {'id':'CGVI0210',
+        'name':'prashu',
+        'batch':'PFS-VSP-010',
+        'place':'vizag',
+        'branch':'codegnan'}
+print(user)
+print(len(user))
+print(user['name'],user['batch'])
+#Typecasting for dictionary ------> bool,set,list,str,tuple,int,float,frozenset......
+'''
+#Comments ----> Single line comments -----> #
+#Multi line comments (doc string)  ------> triple single quotes
+
+#operators ----->operators perform operations over operands
+#Arithmetic operators -----> +,-,*,/(float division), //(flooring division)
+#%(modulus),**(exponential)
+#Comparision operators (Relational Operators)
+#Assignment operators
+#Logical operators ----> and,or,not
+#Identity operators-----> is,is not
+#membership operators------> in, not in
+#Bitwise operators
+price=44
+quantity=2
+print(price*quantity)
+print(price/2) #result is always is float
+print(price//2) #return result in integer
+print(price%2) #returns remainder
+print(price**2)
 
 
 
