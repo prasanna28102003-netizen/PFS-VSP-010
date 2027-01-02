@@ -108,7 +108,7 @@ print(type(data))
 valid = True
 print(valid)
 print(type(valid))
-"""
+
 #Typecasting or typeconversion ----> converting one type to another type
 #int  ---->float,complex,bool
 #every built-in datatype is a built-in function.....
@@ -121,5 +121,41 @@ print(c)
 d=complex(age) #complexing to complex type...
 print(d)
 e = bool(age)  #bool(anything) ---> true,bool(nothing) ----> false
+print(e)
+print(type(e))
+"""
+#Float -----> int, complex , bool
+temperature = 20.8
+c = int(temperature)
+print(c)
+print(type(c))
+d = complex(temperature)
+print(d)
+print(type(d))
+e = bool(temperature)
+print(e)
+print(type(e))
+
+#Bool -----> int,float,complex
+cost = False
+c = int(cost)
+print(c)
+print(type(c))
+d = float(cost)
+print(d)
+print(type(d))
+e = complex(cost)
+print(e)
+print(type(e))
+
+#Complex ----> int,float,bool
+gender =10+18j
+c = int(gender.real)
+print(c)
+print(type(c))
+d = float(gender.real)
+print(d)
+print(type(d))
+e = bool(gender.real)
 print(e)
 print(type(e))
